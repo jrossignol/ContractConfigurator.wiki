@@ -12,6 +12,6 @@ BEHAVIOUR
     // Type:      <a href="String-Type">string</a>
     // Required:  Yes (multiples allowed)
     //
-    techId = engineering101
+    techID = engineering101
 }
 </pre>
