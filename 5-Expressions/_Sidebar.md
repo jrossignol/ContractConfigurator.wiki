@@ -6,6 +6,7 @@
     * [[Numeric|Numeric-Type]]
     * [[String|String-Type]]
 * KSP Types
+    * [[Agent|Agent-Type]]
     * [[AvailablePart|AvailablePart-Type]]
     * [[CelestialBody|CelestialBody-Type]]
     * [[ExperienceTrait|ExperienceTrait-Type]]
