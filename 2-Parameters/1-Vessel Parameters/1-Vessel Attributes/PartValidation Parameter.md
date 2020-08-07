@@ -40,14 +40,23 @@ PARAMETER
 
     // Extended PartModule check.  This is used to look for very specific part
     // module attributes.  The MODULE node may contain any attribute, and those
-    // attributes will be matched against the part modules in the parts.
+    // attributes will be matched against the part modules in the parts.  Each
+    // attribute can be preceded by a label attribute, which will override the
+    // logic that attemps derives an English name from the key (e.g
+    // "experimentID" would become "Experiment ID").  The label also allows
+    // localisation to be supported
     //
     // Required:  No (multiples allowed)
     //
     MODULE
     {
         name = ModuleScienceExperiment
+
+        label = Experiment
         experimentID = mysteryGoo
+
+        label = Other Thing
+        otherThing = anotherAttribute
     }
 
     // Part manufacturer to check for.
