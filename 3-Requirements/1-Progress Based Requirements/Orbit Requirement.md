@@ -15,7 +15,7 @@ REQUIREMENT
     //     MANNED
     //     UNMANNED
     //
-    checkType = Manned
+    checkType = MANNED
 
     // Target body, defaulted from the contract if not supplied.
     //

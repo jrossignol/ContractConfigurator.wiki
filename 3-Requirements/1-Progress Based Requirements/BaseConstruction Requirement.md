@@ -14,10 +14,10 @@ REQUIREMENT
     // Type:      <a href="Enumeration-Type">ProgressCelestialBodyRequirement.CheckType</a>
     // Required:  No
     // Values:
-    //     Manned
-    //     Unmanned
+    //     MANNED
+    //     UNMANNED
     //
-    checkType = Manned
+    checkType = MANNED
 
     // Target body, defaulted from the contract if not supplied.
     //
