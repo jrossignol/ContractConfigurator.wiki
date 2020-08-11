@@ -46,6 +46,6 @@ REQUIREMENT
     //     Grapple
     //     Wheel
     partModuleType = Antenna
-    partModuleType = Power
+    partModuleType = Generator
 }
 </pre>
