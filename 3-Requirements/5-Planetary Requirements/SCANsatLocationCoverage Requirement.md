@@ -33,19 +33,15 @@ REQUIREMENT:NEEDS[SCANsat]
     // Type:      <a href="Enumeration-Type">SCANdata.SCANtype</a>
     // Required:  Yes
     // Values:
-    //     AltimetryLoRes
     //     AltimetryHiRes
-    //     Altimetry
-    //     VisualLoRes
-    //     Biome
+    //     AltimetryLoRes
     //     Anomaly
     //     AnomalyDetail
-    //     VisualHiRes
-    //     ResourceLoRes
+    //     Biome
     //     ResourceHiRes
-    //     Everything_SCAN
-    //     Science
-    //     Everything
+    //     ResourceLoRes
+    //     VisualHiRes
+    //     VisualLoRes
     //
     scanType = Biome
 }
