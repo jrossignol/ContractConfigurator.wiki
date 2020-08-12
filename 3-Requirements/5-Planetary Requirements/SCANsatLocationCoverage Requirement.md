@@ -36,21 +36,16 @@ REQUIREMENT:NEEDS[SCANsat]
     //     AltimetryLoRes
     //     AltimetryHiRes
     //     Altimetry
+    //     VisualLoRes
     //     Biome
     //     Anomaly
     //     AnomalyDetail
-    //     Kethane
-    //     Ore
-    //     Uranium
-    //     Thorium
-    //     Alumina
-    //     Water
-    //     Aquifer
-    //     Minerals
-    //     Substrate
-    //     Karbonite
-    //     KEEZO
-    //     FuzzyResources
+    //     VisualHiRes
+    //     ResourceLoRes
+    //     ResourceHiRes
+    //     Everything_SCAN
+    //     Science
+    //     Everything
     //
     scanType = Biome
 }
