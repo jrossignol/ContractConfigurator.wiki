@@ -11,9 +11,10 @@ REQUIREMENT
     // installed.
     //
     // Type:      <a href="String-Type">string</a>
-    // Required:  Yes (multiples allowed)
+    // Required:  Yes
     // Values:
     //     MakingHistory
+    //     Serenity 
     //
     expansion = MakingHistory
 }
