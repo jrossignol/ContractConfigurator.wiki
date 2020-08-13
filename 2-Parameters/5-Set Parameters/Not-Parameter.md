@@ -1,4 +1,4 @@
-The Not parameter inverts the state of its child parameter.  This frequently is used with the completeInSequence flag.
+The Not parameter inverts the state of its child parameter.
 
 <pre>
 PARAMETER
@@ -15,10 +15,6 @@ PARAMETER
     // Required:  No (defaulted)
     // Default:   Is not true
     //title =
-
-    // Generally need completeInSequence set to true for the Not parameter.
-    // See the <a href=Parameters>Parameters</a> page for more details.
-    completeInSequence = true
 
     PARAMETER
     {

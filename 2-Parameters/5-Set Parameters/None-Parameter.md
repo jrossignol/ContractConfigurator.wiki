@@ -1,4 +1,4 @@
-The None parameter will fail if any of its child parameters are completed.  Note that the correct way to use this is to set the completeInSequence to true and to place this parameter at the bottom of the appropriate group of parameters.  Otherwise, the parameter will get marked as completed almost immediately, which hides the child parameters.
+The None parameter will fail if any of its child parameters are completed.
 
 <pre>
 PARAMETER
@@ -15,10 +15,6 @@ PARAMETER
     // Required:  No (defaulted)
     // Default:   Prevent ALL of the following
     //title =
-
-    // Generally need completeInSequence set to true for the None parameter.
-    // See the <a href=Parameters>Parameters</a> page for more details.
-    completeInSequence = true
 
     PARAMETER
     {
