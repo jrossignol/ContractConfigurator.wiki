@@ -21,7 +21,11 @@ PARAMETER
 
     // Additional notes to display (in the Squad PartTest contract, this is 
     // where they say "Activate through the staging system", etc.)
-    // Default = Test this part anywhere, no other requirements!
-    // notes =
+    //
+    // Type:      <a href="String-Type">string</a>
+    // Required:  No
+    // Default:   None
+    //
+    notes = Test this part anywhere, no other requirements!
 }
 </pre>
