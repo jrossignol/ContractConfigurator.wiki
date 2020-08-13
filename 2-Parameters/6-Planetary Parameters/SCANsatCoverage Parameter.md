@@ -25,24 +25,15 @@ PARAMETER:NEEDS[SCANsat]
     // Type:      <a href="Enumeration-Type">SCANdata.SCANtype</a>
     // Required:  Yes
     // Values:
-    //     AltimetryLoRes
     //     AltimetryHiRes
-    //     Altimetry
-    //     Biome
+    //     AltimetryLoRes
     //     Anomaly
     //     AnomalyDetail
-    //     Kethane
-    //     Ore
-    //     Uranium
-    //     Thorium
-    //     Alumina
-    //     Water
-    //     Aquifer
-    //     Minerals
-    //     Substrate
-    //     Karbonite
-    //     KEEZO
-    //     FuzzyResources
+    //     Biome
+    //     ResourceHiRes
+    //     ResourceLoRes
+    //     VisualHiRes
+    //     VisualLoRes
     //
     scanType = Biome
 }
