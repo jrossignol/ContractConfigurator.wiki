@@ -39,49 +39,19 @@ PARAMETER
     PARAMETER
     {
         name = OrbitMun
-        type = VesselParameterGroup
+        type = ReachState
 
-        title = Orbit the Mun
-
-        PARAMETER
-        {
-            name = ReachState
-            type = ReachState
-
-            situation = ORBITING
-        }
-
-        PARAMETER
-        {
-            name = ReachState
-            type = ReachState
-
-            targetBody = Mun
-        }
+        situation = ORBITING
+        targetBody = Mun
     }
 
     PARAMETER
     {
         name = OrbitMinmus
-        type = VesselParameterGroup
+        type = ReachState
 
-        title = Orbit Minmus
-
-        PARAMETER
-        {
-            name = ReachSituation
-            type = ReachSituation
-
-            situation = ORBITING
-        }
-
-        PARAMETER
-        {
-            name = ReachDestination
-            type = ReachDestination
-
-            targetBody = Minmus
-        }
+        situation = ORBITING
+        targetBody = Minmus
     }
 }
 </pre>
