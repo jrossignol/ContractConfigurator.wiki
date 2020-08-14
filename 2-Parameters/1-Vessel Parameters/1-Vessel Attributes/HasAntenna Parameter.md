@@ -12,7 +12,7 @@ PARAMETER
     // Required:  No (defaulted)
     // Default:   0.0
     //
-    minPower = 100.0
+    minAntennaPower = 100.0
 
     // The maximum antenna power that the vessel can have.
     //
@@ -20,7 +20,7 @@ PARAMETER
     // Required:  No (defaulted)
     // Default:   double.MaxValue
     //
-    maxPower = 1000.0
+    maxAntennaPower = 1000.0
 
     // The type of antenna.
     //
