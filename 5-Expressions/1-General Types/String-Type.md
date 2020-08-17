@@ -16,4 +16,4 @@ The string data type represents all textual strings.  This data type is parsed d
 
 | Function Signature | Description |
 | :--- | :--- |
-| [`string`](String-Type) `Format()`[`string`](String-Type)` format, `[`List`](List-Type)`<T> parameters)` | Formats the string using [Lingoona Grammar]( https://lingoona.com/cgi-bin/grammar#l=en ).  Use this for localization of contract packs, so that the localization files don't have parameters in them (which could potentially break if the contract pack changes, or just make maintenance more difficult. |
+| [`string`](String-Type) `Format()`[`string`](String-Type)` format, `[`List`](List-Type)`<T> parameters)` | Formats the string using [Lingoona Grammar]( https://lingoona.com/cgi-bin/grammar#l=en ).  Use this for localization of contract packs, so that the localization files don't have parameters in them (which could potentially break if the contract pack changes, or just make maintenance more difficult). |
