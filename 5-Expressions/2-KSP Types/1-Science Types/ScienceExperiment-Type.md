@@ -5,6 +5,7 @@ The ScienceExperiment class represents a science experiment that can be run.
 | Method Signature | Description |
 | :--- | :--- |
 | [`string`](String-Type) `Name()` | Returns the name of the experiment. |
+| [`string`](String-Type) `ID()` | Returns the id of the experiment. |
 
 **Global Functions**
 
