@@ -10,6 +10,8 @@ The Kerbal class represents a Kerbal in the game.  This includes ship crew, EVA 
 | [`RosterStatus`](Enumeration-Type) `RosterStatus()` | Get's the Kerbal's status on the roster.  Valid values are Available, Assigned, Dead, and Missing. |
 | [`KerbalType`](Enumeration-Type) `Type()` | Gets the Kerbal's type.  Valid values are Crew, Applicant, Unowned, Tourist. |
 | [`Gender`](Enumeration-Type) `Gender()` | Gets the Kerbal's gender.  Valid values are Male and Female. |
+| [`string`](String-Type) `FirstName()` | The Kerbal's first name. |
+| [`string`](String-Type) `LastName()` | The Kerbal's last name.  Usually Kerman, but mods can change this.|
 
 **Global Functions**
 
